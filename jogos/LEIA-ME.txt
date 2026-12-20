@@ -1,0 +1,57 @@
+CONTROLES DE TOQUE (CELULAR) — LEIA-ME
+=====================================
+
+Os 3 jogos desta pasta são CÓPIAS. Os arquivos originais da pasta
+"Nova pasta (4)" NÃO foram alterados.
+
+Arquivos:
+  - Lamina-Branca-V8-CassinoNovo.html
+  - Nova-Lamina.html
+  - Nova-Lamina-mundo 2.html
+  - Lamina-Branca-Touch.apk   <-- aplicativo para instalar no celular
+
+APK (ANDROID)
+-------------
+"Lamina-Branca-Touch.apk" (37 MB) é um app que abre os 3 jogos
+dentro dele (não precisa de internet):
+
+  1. Copie o APK para o celular (OneDrive, cabo USB, WhatsApp...).
+  2. Toque no arquivo .apk.
+  3. O Android vai pedir para permitir "instalar apps desconhecidos"
+     para o aplicativo que está abrindo o arquivo (Arquivos, OneDrive,
+     Chrome...). Autorize.
+  4. Se o Play Protect avisar que é de desenvolvedor desconhecido,
+     toque em "Instalar mesmo assim".
+  5. Abra o app "Lâmina Branca" e escolha o mundo.
+
+É um APK de teste (assinatura de depuração). Funciona offline.
+O botão Voltar do celular volta para o menu do app.
+
+CONTROLES
+---------
+- Joystick no canto inferior esquerdo (substitui WASD / setas).
+- ⚔ atacar (segure para atacar sem parar), 💨 esquivar.
+- 🧪 / ⚡ poções de vida e estamina (teclas 1 e 2).
+- Barra de 6 habilidades (E Q R F Z X):
+    toque na habilidade;
+    depois toque NA TELA no lugar onde ela deve cair;
+    ✕ ou tocar na mesma habilidade cancela.
+- ☰ (canto superior direito) abre: Loja (B), Atributos (C),
+  Inventário (I), Interagir (E), Voltar 🌳, Editar lobby (G) e Pausa (Esc).
+- ✋ botão grande de interagir no lobby / Trono do Zodíaco / exploração.
+
+O menu ☰ fica fechado para não atrapalhar; toque nele para abrir.
+
+OBSERVAÇÕES
+-----------
+- Os controles aparecem sozinhos em celulares/tablets.
+  No PC continuam escondidos; para testar no PC use ?touch=1 no fim
+  do endereço (ex.: Lamina-Branca-V8-CassinoNovo.html?touch=1).
+- Deixe o celular na horizontal (paisagem) para as arenas.
+- O portal da arena mostra os 3 modos lado a lado, com
+  "Entrar na Arena" e "Voltar" sempre visíveis.
+- Os arquivos HTML também funcionam direto no navegador do celular.
+
+Arquivos de prévia (só para conferir no PC, precisam de servidor local):
+  - _preview-celular.html
+  - _preview-mundos.html
